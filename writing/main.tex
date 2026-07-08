@@ -1,6 +1,9 @@
 % main.tex — Dempsey Lab manuscript template (JASA-style article)
-% Structure mirrors the lab's standard methods paper. Each section carries a
-% comment explaining what belongs there; delete the comments as you write.
+% GENERAL METHODS structure: Intro (w/ Contributions), Related Work,
+% Method (Notation / Core method / Theory), Simulations, Application.
+% For estimand-driven causal papers use main-causal.tex instead (Setup and
+% Estimand / Identification / Estimation). Keep one, delete the other, and
+% name the keeper main.tex. Comments explain what belongs in each section.
 \documentclass[12pt]{article}
 
 \usepackage{amsmath, amssymb, mathtools}
@@ -84,41 +87,46 @@
 
 \section{Introduction}
 \label{sec:intro}
-% What the scientific setting is, what question existing methods answer,
-% and precisely why they fail for this one. End with a numbered list of
-% contributions and a roadmap of the paper. Cite generously — this section
-% positions the work relative to adjacent literatures.
+% The scientific setting, the problem, and why it matters. Motivate with a
+% concrete example the reader can hold onto for the rest of the paper.
 [Placeholder.]
 
-\section{Setup and Estimand}
-\label{sec:setup}
-% Define the observed data structure, potential outcomes, and the estimand
-% BEFORE any method details. State causal assumptions as numbered
-% \begin{assumption} environments. The reader should finish this section
-% knowing exactly what quantity the paper targets and under what conditions
-% it is well-defined.
+\subsection{Contributions}
+\label{sec:contributions}
+% Numbered list of what this paper adds, each contribution one sentence,
+% each verifiable (a theorem, an algorithm, an empirical finding). End
+% with a one-paragraph roadmap of the paper.
 [Placeholder.]
 
-\begin{assumption}[Consistency, no interference, and sequential randomization]
-\label{ass:core}
-[Placeholder.]
-\end{assumption}
-
-\section{Identification}
-\label{sec:id}
-% Derive observed-data representations of the estimand under the stated
-% assumptions. Each representation is a theorem or proposition; proofs go
-% to the appendix. Explain what each representation buys (interpretation,
-% estimation strategy, variance properties).
+\section{Related Work}
+\label{sec:related}
+% Organize by theme, not by paper. Each paragraph: what that line of work
+% achieves, and precisely what gap remains that Section~\ref{sec:method}
+% fills. Be generous and accurate — reviewers come from these literatures.
 [Placeholder.]
 
-\section{Estimation}
-\label{sec:estimation}
-% Estimators built from the identification results: the simple/direct
-% estimator first, then augmented or cross-fitted refinements. Include the
-% large-sample theory (asymptotic normality, variance estimation) here or
-% in a dedicated subsection. Practical fitting details (cross-fitting
-% scheme, nuisance regressions) belong here, not the appendix.
+\section{Method}
+\label{sec:method}
+
+\subsection{Notation and problem formulation}
+\label{sec:notation}
+% Define the data structure, spaces, and target of inference BEFORE any
+% method details. Use lab-notation.sty macros so symbols match other lab
+% papers. State assumptions as numbered \begin{assumption} environments.
+[Placeholder.]
+
+\subsection{Core method}
+\label{sec:core-method}
+% The main construction: estimator, algorithm, or model. Lead with the
+% idea in words, then the formal version. A boxed algorithm or displayed
+% estimating equation the reader can implement is the goal.
+[Placeholder.]
+
+\subsection{Theory}
+\label{sec:theory}
+% Guarantees for the core method: consistency, rates, asymptotic
+% normality, variance estimation. State results here; proofs go to the
+% appendix. After each theorem, one paragraph on what it means in practice.
 [Placeholder.]
 
 \section{Simulation Study}
